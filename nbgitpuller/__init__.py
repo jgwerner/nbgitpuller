@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from .version import __version__
 from .handlers import SyncHandler, UIHandler, LegacyInteractRedirectHandler, LegacyGitSyncRedirectHandler
 from .pull import GitPuller
